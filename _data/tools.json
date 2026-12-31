@@ -7666,6 +7666,14 @@
     "featured": false
   },
   {
+    "name": "QueryLatch",
+    "url": "https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester",
+    "category": "SEO Tools",
+    "pricing": "Freemium",
+    "description": "Compare broad, phrase and exact Google Ads negatives against search terms to spot potential exclusions before updating a campaign.",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
